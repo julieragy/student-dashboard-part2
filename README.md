@@ -27,6 +27,7 @@ A responsive crypto portfolio dashboard extended with browser features from the 
 ## GitHub Pages
 After pushing to `main`, enable Pages from **Settings → Pages → Deploy from a branch → main → /(root)**.
 
-**Live site:** Add your GitHub Pages URL here.
+## GitHub Pages
 
-**Screenshot:** Add a screenshot of the finished dashboard here.
+**Live site:** https://julieragy.github.io/student-dashboard-part2/
+
